@@ -138,7 +138,7 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 
 <sub>made with 🌸, chai and a lot of late-night notes</sub><br/>
 <!--START_SECTION:updated-->
-<sub>last synced 28 Nov 2026, 23:05 UTC</sub>
+<sub>last synced 29 Nov 2026, 04:31 UTC</sub>
 <!--END_SECTION:updated-->
 
 </div>
