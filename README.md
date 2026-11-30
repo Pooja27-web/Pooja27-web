@@ -104,8 +104,7 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 
 <!--START_SECTION:activity-->
 - 🌸 pushed to [**Healthsphere**](https://github.com/Pooja27-web/Healthsphere) · 27d ago
-- 🌸 pushed to [**DATADUO**](https://github.com/Pooja27-web/DATADUO) · 28d ago
-- 🌸 pushed to [**Power-BI-Customer-Sales-Analysis**](https://github.com/Pooja27-web/Power-BI-Customer-Sales-Analysis) · 31d ago
+- 🌸 pushed to [**DATADUO**](https://github.com/Pooja27-web/DATADUO) · 29d ago
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -138,7 +137,7 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 
 <sub>made with 🌸, chai and a lot of late-night notes</sub><br/>
 <!--START_SECTION:updated-->
-<sub>last synced 30 Nov 2026, 05:00 UTC</sub>
+<sub>last synced 30 Nov 2026, 17:43 UTC</sub>
 <!--END_SECTION:updated-->
 
 </div>
