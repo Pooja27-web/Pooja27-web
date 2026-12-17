@@ -103,7 +103,7 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 ## 📓 recent diary entries
 
 <!--START_SECTION:activity-->
-- quiet week, writing in my head ✏️
+- 🌸 pushed to [**LeetCodes**](https://github.com/Pooja27-web/LeetCodes) · yesterday
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -136,7 +136,7 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 
 <sub>made with 🌸, chai and a lot of late-night notes</sub><br/>
 <!--START_SECTION:updated-->
-<sub>last synced 17 Dec 2026, 03:51 UTC</sub>
+<sub>last synced 17 Dec 2026, 12:02 UTC</sub>
 <!--END_SECTION:updated-->
 
 </div>
