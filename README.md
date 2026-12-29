@@ -103,7 +103,8 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 ## 📓 recent diary entries
 
 <!--START_SECTION:activity-->
-- 🌸 pushed to [**LeetCodes**](https://github.com/Pooja27-web/LeetCodes) · 12d ago
+- 🌸 pushed to [**CampusIQ-OnDevice-AI**](https://github.com/Pooja27-web/CampusIQ-OnDevice-AI) · 21h ago
+- 🌸 pushed to [**LeetCodes**](https://github.com/Pooja27-web/LeetCodes) · 13d ago
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -136,7 +137,7 @@ Learning from **Meta**, **IBM**, **Salesforce / AICTE**, **DeepLearning.AI**, **
 
 <sub>made with 🌸, chai and a lot of late-night notes</sub><br/>
 <!--START_SECTION:updated-->
-<sub>last synced 28 Dec 2026, 15:03 UTC</sub>
+<sub>last synced 29 Dec 2026, 01:21 UTC</sub>
 <!--END_SECTION:updated-->
 
 </div>
